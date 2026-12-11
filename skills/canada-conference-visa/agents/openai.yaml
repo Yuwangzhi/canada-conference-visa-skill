@@ -1,0 +1,4 @@
+interface:
+  display_name: "加拿大国际学术会议与访客签证助手"
+  short_description: "全周期管理赴加国际会议（AAAI等）注册、酒店航班、加拿大访客签DIY/中介把关、材料体检打包、VAN报备及高校报销"
+  default_prompt: "请使用 $canada-conference-visa，先核对当届会议官方指引与我的真实进度，再按阶段推进赴加拿大参会与访客签证全流程。"

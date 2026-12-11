@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local private case files & packaged archives (never commit personal data)
+*.zip
+local-check*.json
+case-facts.md
+private/
+dist/
