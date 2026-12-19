@@ -1,0 +1,59 @@
+{
+  "bundle_name": "申请人_国际会议加拿大签证材料_首批预审包_YYYYMMDD",
+  "readme_filename": "0、材料清单与把关说明.txt",
+  "readme_lines": [
+    "本包已按「1、xxx」分类编号整理，供签证审核/翻译/草拟表格使用。",
+    "1、请务必按「1、必读」中官方 PDF 走指定 IRCC 通道并填写当届活动码。",
+    "2、正式递交缴费前，请先将填好的主表、家庭表、补充表与英文说明信发本人逐项核对。",
+    "3、递交当天请第一时间提供官方付款回执、Submission Confirmation、VAN 及录指纹信 BIL。"
+  ],
+  "groups": [
+    {
+      "title": "必读_会议官方与IRCC通道规定",
+      "files": [
+        {
+          "src": "03_visa/Conference-Visa-Additional-Info.pdf",
+          "name": "会议官方签证补充说明（含活动码与VAN回传要求）.pdf"
+        },
+        {
+          "src": "03_visa/IRCC-Registered-Event-Info-Letter.pdf",
+          "name": "IRCC官方注册会议网签指南（通道与填码说明）.pdf"
+        }
+      ]
+    },
+    {
+      "title": "申请人本人材料",
+      "files": [
+        {
+          "src": "03_visa/Personal_Info_Form.docx",
+          "name": "申请人个人信息表_定稿.docx"
+        },
+        {
+          "src": "03_visa/Enrollment_Certificate.pdf",
+          "name": "高校官方中英文在读证明.pdf"
+        },
+        {
+          "src": "03_visa/Supervisor_Funding_Letter.pdf",
+          "name": "导师英文资助证明_已确认定稿.pdf"
+        }
+      ]
+    },
+    {
+      "title": "会议注册与行程材料",
+      "files": [
+        {
+          "src": "01_registration/Registration_Invoice.pdf",
+          "name": "会议注册缴费发票_已支付.pdf"
+        },
+        {
+          "src": "01_registration/Registration_Confirmation_Email.pdf",
+          "name": "会议注册确认邮件打印PDF_含二维码.pdf"
+        },
+        {
+          "src": "02_hotel/Hotel_Confirmation_Refundable.pdf",
+          "name": "免费取消单人酒店英文确认单.pdf"
+        }
+      ]
+    }
+  ]
+}
