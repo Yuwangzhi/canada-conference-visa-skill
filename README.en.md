@@ -45,22 +45,20 @@ Designed for graduate students and researchers traveling from mainland China to 
 flowchart TB
     subgraph S1["Phase 1: Conference Prep & Documents"]
         direction LR
-        A["01 Registration & LOI<br/>Invoice · QR Email · LOI Check"] --> B["02 Hotel & Planned Flights<br/>Refundable Solo Hotel · No US Transit"]
-        B --> C["03 Documents & Funding<br/>Funding Split · Flatbed Scans"]
-        C --> D["04 Preflight & Packaging<br/>check_uploads · pack_delivery"]
+        A("01 Registration<br/>Invoice & QR Email<br/>Verify LOI Fields") --> B("02 Hotel & Flights<br/>Refundable Hotel<br/>No US Transit")
+        B --> C("03 Docs & Funds<br/>Funding Split<br/>Flatbed Scans")
+        C --> D("04 Preflight Pack<br/>check_uploads<br/>pack_delivery")
     end
 
     subgraph S2["Phase 2: Filing, Biometrics & Closeout"]
         direction LR
-        E{"05 Filing Mode"} -->|DIY| F["GCKey + IMM 5257<br/>1a=Other, 1b=Event Code<br/>Desktop Adobe Validate"]
-        E -->|Agency| G["5 Pre-Filing Requirements<br/>6-Point Pre-Submit Check"]
-        F --> H["06 Receipts & VAN<br/>3 Official PDFs · VAN Form · UCI Log"]
-        G --> H
-        H --> I["07 VFS Biometrics<br/>Single-Sided Pack · Keep Returns"]
-        I --> J["08 PPR & University Closeout<br/>Stamping · Approval · 7-Day Return Log"]
+        E1("05a DIY Filing<br/>GCKey · IMM 5257<br/>Desktop Validate") --> H("06 Receipts & VAN<br/>3 Official PDFs<br/>VAN Form & UCI")
+        E2("05b Agency Mode<br/>5 Pre-Filing Rules<br/>6-Point Audit") --> H
+        H --> I("07 VFS Biometrics<br/>Single-Sided Pack<br/>Keep Return Slips")
+        I --> J("08 PPR & Closeout<br/>Passport Stamping<br/>Approval & 7d Log")
     end
 
-    D --> E
+    S1 --> S2
 ```
 
 ### 8-Phase Summary

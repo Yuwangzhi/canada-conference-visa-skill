@@ -46,22 +46,20 @@
 flowchart TB
     subgraph S1["一、会议前置与材料准备"]
         direction LR
-        A["01 会议注册与邀请函<br/>发票 · 确认邮件 · 邀请函校对"] --> B["02 酒店与拟订航班<br/>可退单人酒店 · 避美签转机"]
-        B --> C["03 材料收集与资金链<br/>多源资金分工 · 原件彩扫"]
-        C --> D["04 本地检查与打包<br/>check_uploads · pack_delivery"]
+        A("01 注册与邀请函<br/>发票 · 确认邮件<br/>核对邀请函字段") --> B("02 酒店与拟订航班<br/>可退单人酒店<br/>避开美国转机")
+        B --> C("03 材料与资金链<br/>多源资金分工<br/>平板彩扫证件")
+        C --> D("04 检查与打包<br/>check_uploads<br/>pack_delivery")
     end
 
     subgraph S2["二、填表递交与签证收尾"]
         direction LR
-        E{"05 办理模式"} -->|DIY 网签| F["GCKey + IMM 5257<br/>1a=Other, 1b=活动码<br/>桌面 Adobe Validate"]
-        E -->|中介代办| G["前置 5 项要求<br/>递交前 6 项核对"]
-        F --> H["06 回执与 VAN 报备<br/>三件套 · VAN 提交 · UCI 归档"]
-        G --> H
-        H --> I["07 VFS 录指纹<br/>单面打印包 · 退回材料留存"]
-        I --> J["08 贴签与校内报销<br/>PPR 贴签 · 批件 · 7日归国登记"]
+        E1("05a DIY 网签<br/>GCKey + IMM 5257<br/>桌面 Validate") --> H("06 回执与 VAN<br/>三件套归档<br/>交 VAN · 记 UCI")
+        E2("05b 中介代办<br/>前置 5 项要求<br/>递交前 6 项核对") --> H
+        H --> I("07 VFS 录指纹<br/>单面打印手写<br/>留存退回材料")
+        I --> J("08 贴签与报销<br/>PPR 贴签出票<br/>批件 · 7日登记")
     end
 
-    D --> E
+    S1 --> S2
 ```
 
 ### 办理模式分工
